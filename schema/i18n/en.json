@@ -1,0 +1,7 @@
+{
+  "plugin.ultradns-dns.name": "Ultradns",
+  "plugin.ultradns-dns.description": "ACME DNS-01 via Ultradns.",
+  "plugin.ultradns-dns.access.username": "API Username",
+  "plugin.ultradns-dns.access.password": "API Password",
+  "plugin.ultradns-dns.config.endpoint": "API endpoint URL, defaults to https://api.ultradns.com/"
+}

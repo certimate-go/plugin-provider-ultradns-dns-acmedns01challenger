@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "ultradns-dns",
+  "access_provider_type": "ultradns-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "ultradns-dns.exe",
+  "icon": "icon.svg",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.ultradns-dns.name",
+  "description": "ACME DNS-01 via Ultradns."
+}

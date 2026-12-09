@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ultradns-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.ultradns-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.ultradns-dns.access.password",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

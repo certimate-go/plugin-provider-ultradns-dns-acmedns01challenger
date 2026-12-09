@@ -1,0 +1,7 @@
+{
+  "plugin.ultradns-dns.name": "Ultradns",
+  "plugin.ultradns-dns.description": "通过 Ultradns 完成 ACME DNS-01 验证。",
+  "plugin.ultradns-dns.access.username": "用户名",
+  "plugin.ultradns-dns.access.password": "密码",
+  "plugin.ultradns-dns.config.endpoint": "端点"
+}
